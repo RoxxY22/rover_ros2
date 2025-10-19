@@ -1,0 +1,51 @@
+[1.300s] Invoking command in '/home/roxyy/amr_ws/src/amr_description': PYTHONPATH=/home/roxyy/amr_ws/build/amr_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/roxyy/amr_ws/install/amr_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/amr_description build --build-base /home/roxyy/amr_ws/build/amr_description/build install --record /home/roxyy/amr_ws/build/amr_description/install.log --single-version-externally-managed install_data
+[1.781s] running egg_info
+[1.782s] writing ../../build/amr_description/amr_description.egg-info/PKG-INFO
+[1.783s] writing dependency_links to ../../build/amr_description/amr_description.egg-info/dependency_links.txt
+[1.783s] writing entry points to ../../build/amr_description/amr_description.egg-info/entry_points.txt
+[1.783s] writing requirements to ../../build/amr_description/amr_description.egg-info/requires.txt
+[1.783s] writing top-level names to ../../build/amr_description/amr_description.egg-info/top_level.txt
+[1.787s] reading manifest file '../../build/amr_description/amr_description.egg-info/SOURCES.txt'
+[1.790s] writing manifest file '../../build/amr_description/amr_description.egg-info/SOURCES.txt'
+[1.790s] running build
+[1.790s] running build_py
+[1.790s] creating /home/roxyy/amr_ws/build/amr_description/build
+[1.790s] creating /home/roxyy/amr_ws/build/amr_description/build/lib
+[1.791s] creating /home/roxyy/amr_ws/build/amr_description/build/lib/amr_description
+[1.791s] copying amr_description/__init__.py -> /home/roxyy/amr_ws/build/amr_description/build/lib/amr_description
+[1.791s] running install
+[1.791s] running install_lib
+[1.792s] creating /home/roxyy/amr_ws/install/amr_description/lib/python3.10/site-packages/amr_description
+[1.793s] copying /home/roxyy/amr_ws/build/amr_description/build/lib/amr_description/__init__.py -> /home/roxyy/amr_ws/install/amr_description/lib/python3.10/site-packages/amr_description
+[1.794s] byte-compiling /home/roxyy/amr_ws/install/amr_description/lib/python3.10/site-packages/amr_description/__init__.py to __init__.cpython-310.pyc
+[1.794s] running install_data
+[1.794s] creating /home/roxyy/amr_ws/install/amr_description/share/ament_index
+[1.794s] creating /home/roxyy/amr_ws/install/amr_description/share/ament_index/resource_index
+[1.794s] creating /home/roxyy/amr_ws/install/amr_description/share/ament_index/resource_index/packages
+[1.794s] copying resource/amr_description -> /home/roxyy/amr_ws/install/amr_description/share/ament_index/resource_index/packages
+[1.794s] copying package.xml -> /home/roxyy/amr_ws/install/amr_description/share/amr_description
+[1.795s] creating /home/roxyy/amr_ws/install/amr_description/share/amr_description/launch
+[1.795s] copying launch/gazebo.launch.py -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/launch
+[1.795s] copying launch/display.launch.py -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/launch
+[1.795s] creating /home/roxyy/amr_ws/install/amr_description/share/amr_description/urdf
+[1.795s] copying urdf/amr.gazebo -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/urdf
+[1.795s] copying urdf/materials.xacro -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/urdf
+[1.796s] copying urdf/amr.xacro -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/urdf
+[1.796s] copying urdf/amr.ros2control -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/urdf
+[1.796s] creating /home/roxyy/amr_ws/install/amr_description/share/amr_description/meshes
+[1.796s] copying meshes/lidar_link_1.stl -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/meshes
+[1.797s] copying meshes/left_rear_wheel_1.stl -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/meshes
+[1.797s] copying meshes/right_forward_wheel_1.stl -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/meshes
+[1.798s] copying meshes/left_forward_wheel_1.stl -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/meshes
+[1.798s] copying meshes/base_link.stl -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/meshes
+[1.798s] copying meshes/right_rear_wheel_1.stl -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/meshes
+[1.799s] copying meshes/camera_link_1.stl -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/meshes
+[1.799s] creating /home/roxyy/amr_ws/install/amr_description/share/amr_description/config
+[1.799s] copying config/display.rviz -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/config
+[1.799s] copying config/ros_gz_bridge_gazebo.yaml -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/config
+[1.800s] copying config/gazebo.rviz -> /home/roxyy/amr_ws/install/amr_description/share/amr_description/config
+[1.800s] running install_egg_info
+[1.803s] Copying ../../build/amr_description/amr_description.egg-info to /home/roxyy/amr_ws/install/amr_description/lib/python3.10/site-packages/amr_description-0.0.0-py3.10.egg-info
+[1.804s] running install_scripts
+[1.846s] writing list of installed files to '/home/roxyy/amr_ws/build/amr_description/install.log'
+[1.892s] Invoked command in '/home/roxyy/amr_ws/src/amr_description' returned '0': PYTHONPATH=/home/roxyy/amr_ws/build/amr_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/roxyy/amr_ws/install/amr_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/amr_description build --build-base /home/roxyy/amr_ws/build/amr_description/build install --record /home/roxyy/amr_ws/build/amr_description/install.log --single-version-externally-managed install_data

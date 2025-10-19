@@ -1,0 +1,11 @@
+[1.316s] Invoking command in '/home/roxyy/amr_ws/src/amr_description': PYTHONPATH=/home/roxyy/amr_ws/build/amr_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/roxyy/amr_ws/install/amr_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/amr_description build --build-base /home/roxyy/amr_ws/build/amr_description/build install --record /home/roxyy/amr_ws/build/amr_description/install.log --single-version-externally-managed install_data
+[1.778s] running egg_info
+[1.779s] creating ../../build/amr_description/amr_description.egg-info
+[1.779s] writing ../../build/amr_description/amr_description.egg-info/PKG-INFO
+[1.780s] writing dependency_links to ../../build/amr_description/amr_description.egg-info/dependency_links.txt
+[1.780s] writing entry points to ../../build/amr_description/amr_description.egg-info/entry_points.txt
+[1.780s] writing requirements to ../../build/amr_description/amr_description.egg-info/requires.txt
+[1.780s] writing top-level names to ../../build/amr_description/amr_description.egg-info/top_level.txt
+[1.780s] writing manifest file '../../build/amr_description/amr_description.egg-info/SOURCES.txt'
+[1.782s] error: package directory 'amr_description' does not exist
+[1.818s] Invoked command in '/home/roxyy/amr_ws/src/amr_description' returned '1': PYTHONPATH=/home/roxyy/amr_ws/build/amr_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/roxyy/amr_ws/install/amr_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/amr_description build --build-base /home/roxyy/amr_ws/build/amr_description/build install --record /home/roxyy/amr_ws/build/amr_description/install.log --single-version-externally-managed install_data

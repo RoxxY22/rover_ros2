@@ -1,0 +1,110 @@
+<?xml version="1.0"?>
+<robot name="amr" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:property name="body_color" value="Gazebo/Silver"/>
+
+  <!-- Material and contact settings for all major links -->
+  <gazebo reference="base_link">
+    <material>${body_color}</material>
+    <mu1>0.2</mu1>
+    <mu2>0.2</mu2>
+    <self_collide>true</self_collide>
+    <gravity>true</gravity>
+  </gazebo>
+
+  <gazebo reference="lidar_link_1">
+    <material>${body_color}</material>
+    <mu1>0.2</mu1><mu2>0.2</mu2>
+    <self_collide>false</self_collide>
+  </gazebo>
+
+  <gazebo reference="camera_link_1">
+    <material>${body_color}</material>
+    <mu1>0.2</mu1><mu2>0.2</mu2>
+    <self_collide>false</self_collide>
+  </gazebo>
+
+  <gazebo reference="right_rear_wheel_1">
+    <material>${body_color}</material>
+    <mu1>0.4</mu1><mu2>0.4</mu2>
+    <self_collide>false</self_collide>
+  </gazebo>
+
+  <gazebo reference="right_forward_wheel_1">
+    <material>${body_color}</material>
+    <mu1>0.4</mu1><mu2>0.4</mu2>
+    <self_collide>false</self_collide>
+  </gazebo>
+
+  <gazebo reference="left_forward_wheel_1">
+    <material>${body_color}</material>
+    <mu1>0.4</mu1><mu2>0.4</mu2>
+    <self_collide>false</self_collide>
+  </gazebo>
+
+  <gazebo reference="left_rear_wheel_1">
+    <material>${body_color}</material>
+    <mu1>0.4</mu1><mu2>0.4</mu2>
+    <self_collide>false</self_collide>
+  </gazebo>
+
+  <!-- ===============================
+       GAZEBO FORTRESS SYSTEM PLUGINS
+       =============================== -->
+
+  <!-- ros2_control (wheel velocity control + joint states) -->
+  <plugin name="ros2_control" filename="libgz-sim-ros2-control-system.so">
+    <parameters>package://amr_description/config/ros2_control.yaml</parameters>
+  </plugin>
+
+  <!-- Differential drive motion system -->
+  <plugin name="diff_drive" filename="gz-sim-diff-drive-system">
+    <left_joint>left_forward_wheel_joint</left_joint>
+    <left_joint>left_rear_wheel_joint</left_joint>
+    <right_joint>right_forward_wheel_joint</right_joint>
+    <right_joint>right_rear_wheel_joint</right_joint>
+    <wheel_separation>0.10</wheel_separation>   <!-- adjust to CAD -->
+    <wheel_radius>0.05</wheel_radius>           <!-- adjust to CAD -->
+    <odom_frame>odom</odom_frame>
+    <robot_base_frame>base_link</robot_base_frame>
+    <topic>amr/cmd_vel</topic>
+    <odom_publisher>amr/odom</odom_publisher>
+    <publish_odom>true</publish_odom>
+    <publish_tf>false</publish_tf>
+    <cmd_vel_timeout>0.5</cmd_vel_timeout>
+  </plugin>
+
+  <!-- LiDAR sensor (RPLiDAR A1 style) -->
+  <plugin name="lidar_sensor" filename="gz-sim-sensors-system">
+    <sensor name="rplidar_a1" type="gpu_lidar">
+      <parent>lidar_link_1</parent>
+      <pose>0 0 0 0 0 0</pose>
+      <update_rate>10</update_rate>
+      <lidar>
+        <horizontal>
+          <samples>720</samples>
+          <resolution>1</resolution>
+          <min_angle>-3.14159</min_angle>
+          <max_angle>3.14159</max_angle>
+        </horizontal>
+        <range>
+          <min>0.12</min>
+          <max>12.0</max>
+          <resolution>0.01</resolution>
+        </range>
+      </lidar>
+      <topic>amr/scan</topic>
+    </sensor>
+  </plugin>
+
+  <!-- IMU sensor -->
+  <plugin name="imu_sensor" filename="gz-sim-sensors-system">
+    <sensor name="imu_sensor" type="imu">
+      <parent>imu_link</parent>
+      <pose>0 0 0 0 0 0</pose>
+      <update_rate>100</update_rate>
+      <topic>amr/imu</topic>
+    </sensor>
+  </plugin>
+
+</robot>
